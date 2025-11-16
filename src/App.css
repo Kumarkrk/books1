@@ -1,38 +1,65 @@
+/* Whole page center layout */
 .App {
   text-align: center;
+  max-width: 600px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+  padding: 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Heading styles */
+h1 {
+  color: #333;
+  margin-bottom: 10px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h3 {
+  color: #444;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* Input box style */
+input,
+textarea {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+/* Submit and delete buttons */
+button {
+  padding: 10px 15px;
+  margin: 8px;
+  border: none;
+  background-color: #0a84ff;
   color: white;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 5px;
 }
 
-.App-link {
-  color: #61dafb;
+/* Hover effect */
+button:hover {
+  background-color: #0066d6;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Red delete button */
+button.delete-btn {
+  background-color: #ff3b30;
+}
+
+button.delete-btn:hover {
+  background-color: #d42a23;
+}
+
+/* Each book item card */
+.book-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  text-align: left;
 }
